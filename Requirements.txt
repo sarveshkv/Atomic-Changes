@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+requests
+plotly
+sqlite3-binary
+streamlit-option-menu
+matplotlib
+prophet
+pmdarima
+scikit-learn
